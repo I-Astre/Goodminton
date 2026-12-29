@@ -24,8 +24,6 @@
 - **1v1, 2v1 and 2v2** matches, with in-game chat
 - **Solo practice** against a bot with Easy / Normal / Hard difficulty — the bot picks a different character every match
 - **11 playable characters**, each with their own look
-- **Boss matches** — take on a boss bot in a special challenge
-- **Unlockable rackets** — earn special rackets with their own perks, like faster smashes, higher jumps and longer reach
 - **Elemental smash particles** for every character — wind swirls, lightning, bubbles, leaves, crystals, ice and fire
 - **Mobile-first controls** — joystick to move, jump, and hit/smash buttons
 - Lightweight: the whole game is a single HTML file (Three.js + PeerJS), wrapped as an Android APK
